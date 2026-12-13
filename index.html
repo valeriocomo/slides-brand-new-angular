@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<title>Le slide si sono spostate</title>
+<link rel="canonical" href="https://valeriocomo.github.io/slides/brand-new-angular/">
+<script>
+  // Redirect da https://valeriocomo.github.io/slides-brand-new-angular/<resto>
+  //        a  https://valeriocomo.github.io/slides/brand-new-angular/<resto>
+  // Il resto del percorso (numero di slide, /presenter/3, ...) viene mantenuto.
+  (function () {
+    var TARGET = '/slides/brand-new-angular/';
+    var rest = window.location.pathname.replace(/^\/[^/]+\/?/, '');
+    window.location.replace(TARGET + rest + window.location.search + window.location.hash);
+  })();
+</script>
+<noscript><meta http-equiv="refresh" content="0; url=https://valeriocomo.github.io/slides/brand-new-angular/"></noscript>
+</head>
+<body>
+  <p>Le slide si sono spostate: <a href="https://valeriocomo.github.io/slides/brand-new-angular/">valeriocomo.github.io/slides/brand-new-angular</a></p>
+</body>
+</html>
